@@ -1,0 +1,58 @@
+/* Importar Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+/* Estilo general */
+.reveal {
+  background-color: #f4c2c2; /* rosa palo */
+  color: #8B0000; /* rosa oscuro (dark red) */
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Portada (primer slide) con tamaño normal */
+.reveal .slides section:first-of-type h1,
+.reveal .slides section:first-of-type h2,
+.reveal .slides section:first-of-type h3 {
+  font-size: 2.2em;
+  color: #8B0000; /* rosa oscuro */
+}
+
+/* Subtítulos en el resto de las diapositivas */
+.reveal .slides section:not(:first-of-type) h2 {
+  font-size: 1.4em;
+  font-weight: 600;
+  color: #8B0000;
+}
+
+/* Títulos principales en el resto de las diapositivas */
+.reveal .slides section:not(:first-of-type) h1 {
+  font-size: 1.8em;
+  color: #8B0000;
+}
+
+/* Texto normal */
+.reveal p {
+  color: #8B0000;
+  font-size: 0.9em;
+}
+
+/* Bloques de código */
+.reveal pre code {
+  background-color: #ffe4e1;
+  color: #8B0000;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: 'Montserrat', monospace;
+  font-size: 0.85em;
+}
+
+/* Links */
+.reveal a {
+  color: #8B0000;
+  border-bottom: 1px solid #8B0000;
+}
+
+/* Scroll SOLO en las diapositivas que lo necesiten */
+.reveal .slides section.scrollable {
+  overflow-y: auto;
+  max-height: 100vh;
+}
